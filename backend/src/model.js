@@ -1,4 +1,4 @@
-import pool from "..";
+import pool from "../index.js";
 const create = async (user) => {
   const { name, email, password } = user;
   const queryResult = await pool.query(
