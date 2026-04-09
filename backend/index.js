@@ -2,7 +2,7 @@ import express from "express"
 import cors from "cors"
 import dotenv from "dotenv"
 import pkg from "pg"
-import route from "./src/routes.js"
+import route from "./src/routes/routes.js"
 import {createClient} from "redis"
 dotenv.config()
 const {Pool} = pkg

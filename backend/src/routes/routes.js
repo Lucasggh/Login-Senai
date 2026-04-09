@@ -1,6 +1,6 @@
 import { Router } from "express";
-import {login,register,logout} from "./controller.js"
-import { authMiddleware } from "./middleware/auth.js";
+import {login,register,logout} from "../controllers/userController.js"
+import { authMiddleware } from "../middleware/auth.js";
 const route = Router() 
 
 route.post("/register",register)

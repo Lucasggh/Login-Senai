@@ -1,4 +1,4 @@
-import * as userService from "./service.js";
+import * as userService from "../services/userService.js";
 
 const register = async (req, res) => {
   try {

@@ -1,8 +1,8 @@
-import { findByEmail, create } from "./model.js";
-import { schema, loginSchema } from "./validation.js";
+import { findByEmail, create } from "../models/userModel.js";
+import { schema, loginSchema } from "../validations/validation.js";
 import bcrypt from "bcrypt";
 import jwt from "jsonwebtoken";
-import { redisClient } from "../index.js";
+import { redisClient } from "../../index.js";
 
 const register = async (data) => {
   try {
